@@ -139,7 +139,7 @@
 (cons 'a (cons 'b (cons 'c 'd)))
 
 ; 2.35. Draw the dotted list ((A . B) (C . D)) in cons cell notation. Write an expression to construct this list.
-(cons (cons 'a 'b) (cons 'c 'd))
+(cons (cons 'a 'b) (cons (cons 'c 'd) NIL))
 
 ; 2.36. Prove by contradiction that this list cannot be constructed using just CONS. Hint: Think about the order in which the cells are created. #1=(A B C . #1#)
 ; Answer: To construct a circular list we need to pass the first and last elements as arguments to the right most CONS, i.e., the first cons cell would have to be constructed before the last con cell which is not how LISP evaluates.
